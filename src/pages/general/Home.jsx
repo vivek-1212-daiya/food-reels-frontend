@@ -20,6 +20,7 @@ function Home() {
     .catch(err => {
       if (err.response?.status === 401) {
         navigate('/user/login');
+        console.log(err)
       } else {
         console.log(err);
       }
