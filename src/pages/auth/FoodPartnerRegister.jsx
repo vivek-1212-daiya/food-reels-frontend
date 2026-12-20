@@ -16,7 +16,7 @@ function FoodPartnerRegister() {
     const phone = e.target.phone.value;
     const password = e.target.password.value;
 
-    const response = await axios.post('http://localhost:3000/api/auth/food-partner/register',{
+    const response = await axios.post(`${import.meta.env.VITE_API_URL}/api/auth/food-partner/register`,{
       contactName:name,
       email,
       address,

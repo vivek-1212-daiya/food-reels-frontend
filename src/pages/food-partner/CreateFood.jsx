@@ -37,7 +37,7 @@ function CreateFood() {
     formData.append('description',description);
     formData.append('video',videoFile);
 
-    const res = await axios.post('http://localhost:3000/api/food',formData,{withCredentials:true});
+    const res = await axios.post(`${import.meta.env.VITE_API_URL}/api/food`,formData,{withCredentials:true});
     
     navigate("/");
 

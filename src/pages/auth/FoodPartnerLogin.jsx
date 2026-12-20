@@ -13,7 +13,7 @@ function FoodPartnerLogin() {
     const email = e.target.email.value;
     const password = e.target.password.value;
     
-    const response = await axios.post("http://localhost:3000/api/auth/food-partner/login",{
+    const response = await axios.post(`${import.meta.env.VITE_API_URL}/api/auth/food-partner/login`,{
       email,
       password
     },{

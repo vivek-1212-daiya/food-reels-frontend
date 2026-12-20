@@ -12,7 +12,7 @@ function Profile() {
   const [videos,setVideos] = useState([]);
   
   useEffect(()=>{
-    axios.get(`http://localhost:3000/api/food-partner/${id}`,{
+    axios.get(`${import.meta.env.VITE_API_URL}/api/food-partner/${id}`,{
       withCredentials:true
     }).then(res=>{
       setProfile(res.data.foodPartner)

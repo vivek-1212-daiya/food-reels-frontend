@@ -54,7 +54,7 @@ function Saved() {
 
   async function bookmarkVideo(item) {
     await axios.post(
-      'http://localhost:3000/api/food/save',
+      `${import.meta.env.VITE_API_URL}/api/food/save`,
       { foodId: item._id },
       { withCredentials: true },
     )

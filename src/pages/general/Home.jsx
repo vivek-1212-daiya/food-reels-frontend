@@ -31,7 +31,7 @@ function Home() {
   }, []);
 
   async function likeVideo(item){
-    const res = await axios.post(`http://localhost:3000/api/food/like`,{foodId:item._id},{
+    const res = await axios.post(`${import.meta.env.VITE_API_URL}/api/food/like`,{foodId:item._id},{
       withCredentials:true
     });
     if(res.data.like){
