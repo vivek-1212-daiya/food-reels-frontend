@@ -1,0 +1,212 @@
+@import './variables.css';
+
+.create-food-page {
+  height: 100vh;
+  height: 100dvh;
+  overflow-y: auto;
+  overscroll-behavior-y: contain;
+  display: grid;
+  place-items: start center;
+  padding: 20px 14px;
+  background: var(--page-background);
+  color: var(--text-primary);
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.create-food-card {
+  width: 100%;
+  margin: auto;
+  padding: 28px 22px;
+  border: 1px solid var(--border-color);
+  border-radius: 18px;
+  background: var(--card-background);
+  box-shadow: var(--shadow);
+}
+
+.create-food-heading {
+  margin-bottom: 26px;
+}
+
+.create-food-badge {
+  display: inline-flex;
+  margin-bottom: 14px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.create-food-heading h1 {
+  margin: 0 0 8px;
+  font-size: 30px;
+  line-height: 1.1;
+  letter-spacing: -0.04em;
+}
+
+.create-food-heading p {
+  margin: 0;
+  color: var(--text-secondary);
+  line-height: 1.55;
+}
+
+.create-food-form {
+  display: grid;
+  gap: 20px;
+}
+
+.create-food-field {
+  display: grid;
+  gap: 8px;
+}
+
+.create-food-field > label:first-child {
+  color: var(--text-primary);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.create-food-field input[type="text"],
+.create-food-field textarea {
+  width: 100%;
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  outline: none;
+  background: var(--surface-background);
+  color: var(--text-primary);
+  transition: border-color 160ms ease, box-shadow 160ms ease, background 160ms ease;
+}
+
+.create-food-field input[type="text"] {
+  height: 48px;
+  padding: 0 14px;
+}
+
+.create-food-field textarea {
+  min-height: 126px;
+  padding: 14px;
+  resize: vertical;
+  line-height: 1.5;
+}
+
+.create-food-field input::placeholder,
+.create-food-field textarea::placeholder {
+  color: var(--text-secondary);
+  opacity: 0.75;
+}
+
+.create-food-field input[type="text"]:focus,
+.create-food-field textarea:focus {
+  border-color: var(--accent);
+  background: var(--card-background);
+  box-shadow: 0 0 0 4px var(--focus-ring);
+}
+
+.create-food-field input[type="file"] {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
+
+.video-upload {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 90px;
+  padding: 16px;
+  border: 1px dashed var(--accent);
+  border-radius: 12px;
+  background: var(--accent-soft);
+  color: var(--text-primary);
+  cursor: pointer;
+  transition: border-color 160ms ease, background 160ms ease;
+}
+
+.video-upload:hover {
+  background: var(--card-background);
+}
+
+.video-upload.has-file {
+  border-style: solid;
+  background: var(--card-background);
+}
+
+.video-upload-icon {
+  width: 42px;
+  height: 42px;
+  flex: 0 0 auto;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--card-background);
+  font-size: 26px;
+  line-height: 1;
+}
+
+.video-upload span:last-child {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+}
+
+.video-upload strong {
+  overflow: hidden;
+  font-size: 15px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.video-upload small {
+  color: var(--text-secondary);
+  font-size: 12px;
+}
+
+.create-food-field:focus-within .video-upload {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 4px var(--focus-ring);
+}
+
+.create-food-button {
+  min-height: 48px;
+  margin-top: 4px;
+  border: 0;
+  border-radius: 10px;
+  background: var(--accent);
+  color: var(--card-background);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 160ms ease, transform 160ms ease;
+}
+
+.create-food-button:hover {
+  background: var(--accent-hover);
+}
+
+.create-food-button:active {
+  transform: translateY(1px);
+}
+
+@media (min-width: 640px) {
+  .create-food-page {
+    padding: 40px 20px;
+  }
+
+  .create-food-card {
+    width: min(100%, 520px);
+    padding: 36px;
+    border-radius: 20px;
+  }
+
+  .create-food-heading h1 {
+    font-size: 34px;
+  }
+}

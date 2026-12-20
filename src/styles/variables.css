@@ -1,0 +1,32 @@
+:root {
+  color-scheme: light;
+
+  --page-background: #f6f7f4;
+  --card-background: #ffffff;
+  --surface-background: #f9faf8;
+  --text-primary: #171916;
+  --text-secondary: #636861;
+  --border-color: #dfe3dc;
+  --accent: #2f6b4f;
+  --accent-hover: #245840;
+  --accent-soft: #e7f1eb;
+  --focus-ring: rgba(47, 107, 79, 0.22);
+  --shadow: 0 20px 50px rgba(31, 41, 35, 0.08);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --page-background: #111410;
+    --card-background: #1a1e19;
+    --surface-background: #202520;
+    --text-primary: #f2f4ef;
+    --text-secondary: #a5ada1;
+    --border-color: #343a33;
+    --accent: #79b695;
+    --accent-hover: #8ac6a5;
+    --accent-soft: #26382d;
+    --focus-ring: rgba(121, 182, 149, 0.25);
+    --shadow: 0 20px 50px rgba(0, 0, 0, 0.28);
+  }
+}
