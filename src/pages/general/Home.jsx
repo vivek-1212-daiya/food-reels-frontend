@@ -11,7 +11,7 @@ function Home() {
   useEffect(() => {
     window.scrollTo(0, 0);
 
-    axios.get('http://localhost:3000/api/food', {
+    axios.get(`${import.meta.env.VITE_API_URL}/api/food`, {
       withCredentials: true
     })
     .then(res => {
